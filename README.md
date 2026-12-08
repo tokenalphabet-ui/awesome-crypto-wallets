@@ -83,6 +83,7 @@ Wallets that need several approvals (for example 2 of 3 keys) before a transacti
 
 - [Revoke.cash](https://revoke.cash/) - Check and revoke token approvals across 80+ networks.
 - [Etherscan Token Approval Checker](https://etherscan.io/tokenapprovalchecker) - Review and revoke token approvals on Ethereum.
+- [IMBA Wallet KYT & Agent API](https://api-docs.imbawallet.com/agent) - Ed25519-signed API and MCP (`https://github.com/IMBAwallet/agent-mcp`) for paid KYT crypto address risk screening across TRON USDT, Ethereum, and Bitcoin, plus spend-only virtual cards with zero crypto-withdrawal endpoints.
 
 ## Comparisons
 
