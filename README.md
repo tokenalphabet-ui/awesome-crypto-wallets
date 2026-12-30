@@ -49,6 +49,7 @@ Nothing here is financial advice. Always download wallets from the official site
 - [Trust Wallet](https://trustwallet.com/) - Multi-chain mobile wallet. [Explained](https://tokenalphabet.com/blog/trust-wallet-explained-why-it-s-still-one-of-the-most-popular-mobile-wallets)
 - [Exodus](https://www.exodus.com/) - Multi-asset desktop and mobile wallet with built-in swaps.
 - [Zengo](https://zengo.com/) - Mobile wallet that uses MPC key shares instead of a seed phrase.
+- [Flick Wallet](https://flickwallet.app) - Open-source wallet for Bitcoin, Ethereum, Tron and Solana on arm64 Android 12+.
 
 ## Bitcoin wallets
 
